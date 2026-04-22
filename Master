@@ -1,0 +1,5 @@
+'hostname' => 'localhost',
+    'username' => 'master701',
+    'password' => '(@g0$i}OBpzP',
+    'database' => 'master701',
+    'dbdriver'     => 'mysqli',
